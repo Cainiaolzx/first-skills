@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Knowledge Cards"
+  short_description: "Turn pasted text or local files into 5-8 knowledge cards"
+  default_prompt: "Use $make-knowledge-cards to turn pasted text or a local Markdown/TXT file into 5-8 concise knowledge cards."
